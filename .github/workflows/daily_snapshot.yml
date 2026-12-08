@@ -5,12 +5,8 @@ on:
   workflow_dispatch:
 
   schedule:
-    # 01h00 heure de Paris
-    - cron: "0 1 * * *"
-      timezone: "Europe/Paris"
-
-    # 01h30 heure de Paris
-    - cron: "30 1 * * *"
+    # Toutes les heures à xxh30, heure de Paris
+    - cron: "30 * * * *"
       timezone: "Europe/Paris"
 
 permissions:
