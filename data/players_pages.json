@@ -15,22 +15,22 @@
     "nom": "alex.c2109",
     "slug": "alexc2109",
     "niveau": 100,
-    "xp": 985932,
+    "xp": 986184,
     "inscription": "24-06-2017",
     "avatar": "https://www.snokido.fr/images/snoki/medium/53.jpg",
     "profileHref": "https://www.snokido.fr/player/alexc2109",
-    "karas": 1298621
+    "karas": 1298873
   },
   {
     "rank": 3,
     "nom": "TheGladiator",
     "slug": "thegladiator",
     "niveau": 100,
-    "xp": 460356,
+    "xp": 460612,
     "inscription": "23-05-2020",
     "avatar": "https://www.snokido.fr/images/snoki/medium/1.jpg",
     "profileHref": "https://www.snokido.fr/player/thegladiator",
-    "karas": 798705
+    "karas": 798965
   },
   {
     "rank": 4,
@@ -48,11 +48,11 @@
     "nom": "Ko0pa",
     "slug": "ko0pa",
     "niveau": 100,
-    "xp": 437494,
+    "xp": 437786,
     "inscription": "24-01-2026",
     "avatar": "https://www.snokido.fr/images/snoki/medium/101.jpg",
     "profileHref": "https://www.snokido.fr/player/ko0pa",
-    "karas": 761923
+    "karas": 762215
   },
   {
     "rank": 6,
@@ -444,11 +444,11 @@
     "nom": "SOMPASONGSACK",
     "slug": "sompasongsack",
     "niveau": 96,
-    "xp": 45608,
+    "xp": 45836,
     "inscription": "11-09-2026",
     "avatar": "https://www.snokido.fr/images/snoki/medium/63.jpg",
     "profileHref": "https://www.snokido.fr/player/sompasongsack",
-    "karas": 344343
+    "karas": 344571
   },
   {
     "rank": 42,
@@ -554,7 +554,7 @@
     "nom": "E1V2R3",
     "slug": "e1v2r3",
     "niveau": 79,
-    "xp": 31276,
+    "xp": 31288,
     "inscription": "15-06-2021",
     "avatar": "https://www.snokido.fr/images/snoki/medium/130.jpg",
     "profileHref": "https://www.snokido.fr/player/e1v2r3",
@@ -697,7 +697,7 @@
     "nom": "SBC1979",
     "slug": "sbc1979",
     "niveau": 68,
-    "xp": 23430,
+    "xp": 23434,
     "inscription": "03-04-2022",
     "avatar": "https://www.snokido.fr/images/snoki/medium/12.jpg",
     "profileHref": "https://www.snokido.fr/player/sbc1979",
@@ -807,7 +807,7 @@
     "nom": "nimja",
     "slug": "nimja",
     "niveau": 65,
-    "xp": 21440,
+    "xp": 21444,
     "inscription": "10-09-2023",
     "avatar": "https://www.snokido.fr/images/snoki/medium/151.jpg",
     "profileHref": "https://www.snokido.fr/player/nimja",
@@ -1313,7 +1313,7 @@
     "nom": "juguer",
     "slug": "juguer",
     "niveau": 57,
-    "xp": 16488,
+    "xp": 16492,
     "inscription": "21-05-2023",
     "avatar": "https://www.snokido.fr/images/snoki/medium/144.jpg",
     "profileHref": "https://www.snokido.fr/player/juguer",
@@ -5842,6 +5842,17 @@
   },
   {
     "rank": 532,
+    "nom": "FOF.L",
+    "slug": "fofl",
+    "niveau": 42,
+    "xp": 8814,
+    "inscription": "18-03-2025",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/133.jpg",
+    "profileHref": "https://www.snokido.fr/player/fofl",
+    "karas": null
+  },
+  {
+    "rank": 533,
     "nom": "farzou_95",
     "slug": "farzou95",
     "niveau": 42,
@@ -5852,7 +5863,7 @@
     "karas": null
   },
   {
-    "rank": 533,
+    "rank": 534,
     "nom": "niskamo14",
     "slug": "niskamo14",
     "niveau": 42,
@@ -5863,7 +5874,7 @@
     "karas": null
   },
   {
-    "rank": 534,
+    "rank": 535,
     "nom": "charkness",
     "slug": "charkness",
     "niveau": 42,
@@ -5874,7 +5885,7 @@
     "karas": null
   },
   {
-    "rank": 535,
+    "rank": 536,
     "nom": "iskander682",
     "slug": "iskander682",
     "niveau": 42,
@@ -5885,7 +5896,7 @@
     "karas": null
   },
   {
-    "rank": 536,
+    "rank": 537,
     "nom": "doumams",
     "slug": "doumams",
     "niveau": 42,
@@ -5896,7 +5907,7 @@
     "karas": null
   },
   {
-    "rank": 537,
+    "rank": 538,
     "nom": "djogbema",
     "slug": "djogbema",
     "niveau": 42,
@@ -5907,7 +5918,7 @@
     "karas": null
   },
   {
-    "rank": 538,
+    "rank": 539,
     "nom": "darkpit",
     "slug": "darkpit",
     "niveau": 42,
@@ -5915,17 +5926,6 @@
     "inscription": "06-11-2015",
     "avatar": "https://www.snokido.fr/images/snoki/medium/13.jpg",
     "profileHref": "https://www.snokido.fr/player/darkpit",
-    "karas": null
-  },
-  {
-    "rank": 539,
-    "nom": "FOF.L",
-    "slug": "fofl",
-    "niveau": 42,
-    "xp": 8778,
-    "inscription": "18-03-2025",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/133.jpg",
-    "profileHref": "https://www.snokido.fr/player/fofl",
     "karas": null
   },
   {
@@ -6095,6 +6095,17 @@
   },
   {
     "rank": 555,
+    "nom": "lenori",
+    "slug": "lenori",
+    "niveau": 42,
+    "xp": 8678,
+    "inscription": "06-11-2021",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/154.jpg",
+    "profileHref": "https://www.snokido.fr/player/lenori",
+    "karas": null
+  },
+  {
+    "rank": 556,
     "nom": "LE-BIG-GAMER",
     "slug": "lebiggamer",
     "niveau": 42,
@@ -6105,7 +6116,7 @@
     "karas": null
   },
   {
-    "rank": 556,
+    "rank": 557,
     "nom": "abinayan",
     "slug": "abinayan",
     "niveau": 42,
@@ -6116,7 +6127,7 @@
     "karas": null
   },
   {
-    "rank": 557,
+    "rank": 558,
     "nom": "shasseur1",
     "slug": "shasseur1",
     "niveau": 42,
@@ -6124,17 +6135,6 @@
     "inscription": "16-03-2018",
     "avatar": "https://www.snokido.fr/images/snoki/medium/156.jpg",
     "profileHref": "https://www.snokido.fr/player/shasseur1",
-    "karas": null
-  },
-  {
-    "rank": 558,
-    "nom": "lenori",
-    "slug": "lenori",
-    "niveau": 42,
-    "xp": 8662,
-    "inscription": "06-11-2021",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/154.jpg",
-    "profileHref": "https://www.snokido.fr/player/lenori",
     "karas": null
   },
   {
@@ -10946,6 +10946,17 @@
   },
   {
     "rank": 996,
+    "nom": "starduse",
+    "slug": "starduse",
+    "niveau": 36,
+    "xp": 6638,
+    "inscription": "20-01-2018",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/153.jpg",
+    "profileHref": "https://www.snokido.fr/player/starduse",
+    "karas": null
+  },
+  {
+    "rank": 997,
     "nom": "naisse",
     "slug": "naisse",
     "niveau": 36,
@@ -10956,7 +10967,7 @@
     "karas": null
   },
   {
-    "rank": 997,
+    "rank": 998,
     "nom": "ABDO45456",
     "slug": "abdo45456",
     "niveau": 36,
@@ -10964,17 +10975,6 @@
     "inscription": "24-01-2018",
     "avatar": "https://www.snokido.fr/images/snoki/medium/160.jpg",
     "profileHref": "https://www.snokido.fr/player/abdo45456",
-    "karas": null
-  },
-  {
-    "rank": 998,
-    "nom": "starduse",
-    "slug": "starduse",
-    "niveau": 36,
-    "xp": 6634,
-    "inscription": "20-01-2018",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/153.jpg",
-    "profileHref": "https://www.snokido.fr/player/starduse",
     "karas": null
   },
   {
@@ -11342,6 +11342,17 @@
   },
   {
     "rank": 1032,
+    "nom": "anthony12345",
+    "slug": "anthony12345",
+    "niveau": 36,
+    "xp": 6542,
+    "inscription": "16-10-2024",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/53.jpg",
+    "profileHref": "https://www.snokido.fr/player/anthony12345",
+    "karas": null
+  },
+  {
+    "rank": 1033,
     "nom": "ihssane28",
     "slug": "ihssane28",
     "niveau": 36,
@@ -11352,7 +11363,7 @@
     "karas": null
   },
   {
-    "rank": 1033,
+    "rank": 1034,
     "nom": "oumar13",
     "slug": "oumar13",
     "niveau": 36,
@@ -11363,7 +11374,7 @@
     "karas": null
   },
   {
-    "rank": 1034,
+    "rank": 1035,
     "nom": "Olivier",
     "slug": "olivier",
     "niveau": 36,
@@ -11371,17 +11382,6 @@
     "inscription": "28-06-2014",
     "avatar": "https://www.snokido.fr/images/snoki/medium/159.jpg",
     "profileHref": "https://www.snokido.fr/player/olivier",
-    "karas": null
-  },
-  {
-    "rank": 1035,
-    "nom": "anthony12345",
-    "slug": "anthony12345",
-    "niveau": 36,
-    "xp": 6538,
-    "inscription": "16-10-2024",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/53.jpg",
-    "profileHref": "https://www.snokido.fr/player/anthony12345",
     "karas": null
   },
   {
@@ -12797,7 +12797,7 @@
     "nom": "Maya20",
     "slug": "maya20",
     "niveau": 35,
-    "xp": 6208,
+    "xp": 6212,
     "inscription": "29-08-2023",
     "avatar": "https://www.snokido.fr/images/snoki/medium/5.jpg",
     "profileHref": "https://www.snokido.fr/player/maya20",
@@ -13850,6 +13850,17 @@
   },
   {
     "rank": 1260,
+    "nom": "sonnic",
+    "slug": "sonnic",
+    "niveau": 35,
+    "xp": 5978,
+    "inscription": "18-02-2022",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/155.jpg",
+    "profileHref": "https://www.snokido.fr/player/sonnic",
+    "karas": null
+  },
+  {
+    "rank": 1261,
     "nom": "timéo",
     "slug": "timeo",
     "niveau": 35,
@@ -13860,7 +13871,7 @@
     "karas": null
   },
   {
-    "rank": 1261,
+    "rank": 1262,
     "nom": "remy06189",
     "slug": "remy06189",
     "niveau": 35,
@@ -13868,17 +13879,6 @@
     "inscription": "27-02-2014",
     "avatar": "https://www.snokido.fr/images/snoki/medium/103.jpg",
     "profileHref": "https://www.snokido.fr/player/remy06189",
-    "karas": null
-  },
-  {
-    "rank": 1262,
-    "nom": "sonnic",
-    "slug": "sonnic",
-    "niveau": 35,
-    "xp": 5974,
-    "inscription": "18-02-2022",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/155.jpg",
-    "profileHref": "https://www.snokido.fr/player/sonnic",
     "karas": null
   },
   {
@@ -15258,6 +15258,17 @@
   },
   {
     "rank": 1388,
+    "nom": "ChristianDom",
+    "slug": "christiandom",
+    "niveau": 34,
+    "xp": 5706,
+    "inscription": "11-10-2024",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/1.jpg",
+    "profileHref": "https://www.snokido.fr/player/christiandom",
+    "karas": null
+  },
+  {
+    "rank": 1389,
     "nom": "soufiane976",
     "slug": "soufiane976",
     "niveau": 34,
@@ -15268,7 +15279,7 @@
     "karas": null
   },
   {
-    "rank": 1389,
+    "rank": 1390,
     "nom": "sangoku976",
     "slug": "sangoku976",
     "niveau": 34,
@@ -15279,7 +15290,7 @@
     "karas": null
   },
   {
-    "rank": 1390,
+    "rank": 1391,
     "nom": "Martino",
     "slug": "martino",
     "niveau": 34,
@@ -15290,7 +15301,7 @@
     "karas": null
   },
   {
-    "rank": 1391,
+    "rank": 1392,
     "nom": "ldldls",
     "slug": "ldldls",
     "niveau": 34,
@@ -15301,7 +15312,7 @@
     "karas": null
   },
   {
-    "rank": 1392,
+    "rank": 1393,
     "nom": "Kyubi424648",
     "slug": "kyubi424648",
     "niveau": 34,
@@ -15312,7 +15323,7 @@
     "karas": null
   },
   {
-    "rank": 1393,
+    "rank": 1394,
     "nom": "WaRRz38",
     "slug": "warrz38",
     "niveau": 34,
@@ -15320,17 +15331,6 @@
     "inscription": "22-09-2020",
     "avatar": "https://www.snokido.fr/images/snoki/medium/159.jpg",
     "profileHref": "https://www.snokido.fr/player/warrz38",
-    "karas": null
-  },
-  {
-    "rank": 1394,
-    "nom": "ChristianDom",
-    "slug": "christiandom",
-    "niveau": 34,
-    "xp": 5698,
-    "inscription": "11-10-2024",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/1.jpg",
-    "profileHref": "https://www.snokido.fr/player/christiandom",
     "karas": null
   },
   {
@@ -20648,6 +20648,17 @@
   },
   {
     "rank": 1878,
+    "nom": "luigi999",
+    "slug": "luigi999",
+    "niveau": 31,
+    "xp": 4914,
+    "inscription": "04-04-2025",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/154.jpg",
+    "profileHref": "https://www.snokido.fr/player/luigi999",
+    "karas": null
+  },
+  {
+    "rank": 1879,
     "nom": "king92",
     "slug": "king92",
     "niveau": 31,
@@ -20658,7 +20669,7 @@
     "karas": null
   },
   {
-    "rank": 1879,
+    "rank": 1880,
     "nom": "gods0008",
     "slug": "gods0008",
     "niveau": 31,
@@ -20666,17 +20677,6 @@
     "inscription": "22-10-2020",
     "avatar": "https://www.snokido.fr/images/snoki/medium/159.jpg",
     "profileHref": "https://www.snokido.fr/player/gods0008",
-    "karas": null
-  },
-  {
-    "rank": 1880,
-    "nom": "luigi999",
-    "slug": "luigi999",
-    "niveau": 31,
-    "xp": 4910,
-    "inscription": "04-04-2025",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/154.jpg",
-    "profileHref": "https://www.snokido.fr/player/luigi999",
     "karas": null
   },
   {
@@ -26874,6 +26874,17 @@
   },
   {
     "rank": 2444,
+    "nom": "eliascordoba",
+    "slug": "eliascordoba",
+    "niveau": 29,
+    "xp": 4302,
+    "inscription": "07-07-2021",
+    "avatar": "https://www.snokido.fr/images/snoki/medium/103.jpg",
+    "profileHref": "https://www.snokido.fr/player/eliascordoba",
+    "karas": null
+  },
+  {
+    "rank": 2445,
     "nom": "charif",
     "slug": "charif",
     "niveau": 29,
@@ -26884,7 +26895,7 @@
     "karas": null
   },
   {
-    "rank": 2445,
+    "rank": 2446,
     "nom": "fazier",
     "slug": "fazier",
     "niveau": 29,
@@ -26895,7 +26906,7 @@
     "karas": null
   },
   {
-    "rank": 2446,
+    "rank": 2447,
     "nom": "yvon78",
     "slug": "yvon78",
     "niveau": 29,
@@ -26906,7 +26917,7 @@
     "karas": null
   },
   {
-    "rank": 2447,
+    "rank": 2448,
     "nom": "Smiley",
     "slug": "smiley",
     "niveau": 29,
@@ -26914,17 +26925,6 @@
     "inscription": "27-06-2016",
     "avatar": "https://www.snokido.fr/images/snoki/medium/162.jpg",
     "profileHref": "https://www.snokido.fr/player/smiley",
-    "karas": null
-  },
-  {
-    "rank": 2448,
-    "nom": "eliascordoba",
-    "slug": "eliascordoba",
-    "niveau": 29,
-    "xp": 4298,
-    "inscription": "07-07-2021",
-    "avatar": "https://www.snokido.fr/images/snoki/medium/103.jpg",
-    "profileHref": "https://www.snokido.fr/player/eliascordoba",
     "karas": null
   },
   {
